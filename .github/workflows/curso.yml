@@ -1,0 +1,19 @@
+name: curso
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  testes-do-aluno:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Setup do curso
+        run: ./comecar.sh < /dev/null
+      - name: Testes do aluno
+        run: ./curso testar
+      - name: Missão atual
+        run: ./curso verificar || echo "::notice::Missão atual ainda não concluída (normal enquanto a missão está em andamento)"

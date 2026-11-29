@@ -1,0 +1,32 @@
+{
+	"hashes": {
+		"AGENTS.md": "0613188f6268cb9113a0705ad93da01b4784d61fb861a79eb2f1a50d7559f479",
+		".claude/settings.json": "389d28bb6c1923c534a9fe6ca526e0cfde7bdeb125bf145ae8b81508b989765a"
+	},
+	"listas": {
+		".claude/skills": [
+			"mentor",
+			"new-move",
+			"open-pr",
+			"repro-battle",
+			"run-scoped-tests",
+			"triage-issue"
+		],
+		".claude/agents": [
+			"code-explorer.md",
+			"mechanics-reviewer.md",
+			"pr-reviewer.md",
+			"test-gap-auditor.md"
+		],
+		".claude/hooks": [
+			"guarda-bash.mjs",
+			"guarda-upstream.mjs"
+		],
+		"docs/specs": [
+			".gitkeep"
+		],
+		"docs/plans": [
+			".gitkeep"
+		]
+	}
+}

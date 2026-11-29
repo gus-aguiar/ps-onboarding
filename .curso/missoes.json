@@ -1,0 +1,33 @@
+[
+ {"id":"M00","titulo":"Primeiro dia","semana":"Semana 1","arquivo":"M00-primeiro-dia.md","checagens":[
+   {"tipo":"arquivo","caminho":"diario/dia-01.md","descricao":"Diário do primeiro dia escrito"}]},
+ {"id":"M01","titulo":"Lendo código alheio","semana":"Semana 1","arquivo":"M01-lendo-codigo-alheio.md","checagens":[
+   {"tipo":"referencias","caminho":"docs/arquitetura.md","minimo":8,"descricao":"docs/arquitetura.md com pelo menos 8 referências arquivo:linha"}]},
+ {"id":"M02","titulo":"Seu primeiro harness","semana":"Semana 1","arquivo":"M02-seu-primeiro-harness.md","checagens":[
+   {"tipo":"alterado","caminho":"AGENTS.md","descricao":"Regra nova no AGENTS.md"},
+   {"tipo":"alterado","caminho":".claude/settings.json","descricao":"Permissão ajustada em .claude/settings.json"}]},
+ {"id":"M03","titulo":"Primeiro bug","semana":"Semana 2","arquivo":"M03-primeiro-bug.md","checagens":[
+   {"tipo":"testesDoAluno","descricao":"Você escreveu um teste antes de corrigir"},
+   {"tipo":"aceite","bugs":["PSO-101"],"descricao":"PSO-101 corrigido (testes de aceite)"},
+   {"tipo":"mentor","descricao":"PR aberto com a saída vermelha e a verde no corpo","pergunta":"Cole o link do PR para o seu mentor revisar."}]},
+ {"id":"M04","titulo":"Bugs em série","semana":"Semana 2","arquivo":"M04-bugs-em-serie.md","checagens":[
+   {"tipo":"aceite","bugs":["PSO-102","PSO-103","PSO-104"],"descricao":"PSO-102, PSO-103 e PSO-104 corrigidos"}]},
+ {"id":"M05","titulo":"Sua primeira skill","semana":"Semana 2","arquivo":"M05-sua-primeira-skill.md","checagens":[
+   {"tipo":"novo","pasta":".claude/skills","descricao":"Skill nova em .claude/skills/"}]},
+ {"id":"M06","titulo":"Montando um subagent","semana":"Semana 3","arquivo":"M06-montando-um-subagent.md","checagens":[
+   {"tipo":"novo","pasta":".claude/agents","descricao":"Subagent novo em .claude/agents/"}]},
+ {"id":"M07","titulo":"MCP: o agente no navegador","semana":"Semana 3","arquivo":"M07-mcp-navegador.md","checagens":[
+   {"tipo":"aceite","bugs":["PSO-106"],"descricao":"PSO-106 corrigido"},
+   {"tipo":"mentor","descricao":"Print do log da batalha antes e depois no PR","pergunta":"Mostre ao mentor o print do log com a cura medida."}]},
+ {"id":"M08","titulo":"Hooks e guarda-corpos","semana":"Semana 3","arquivo":"M08-hooks.md","checagens":[
+   {"tipo":"novo","pasta":".claude/hooks","descricao":"Hook novo em .claude/hooks/"},
+   {"tipo":"alterado","caminho":".claude/settings.json","descricao":"Hook registrado no settings.json"}]},
+ {"id":"M09","titulo":"Feature spec-driven","semana":"Semana 4","arquivo":"M09-feature-spec-driven.md","checagens":[
+   {"tipo":"novo","pasta":"docs/specs","descricao":"Spec em docs/specs/"},
+   {"tipo":"novo","pasta":"docs/plans","descricao":"Plano em docs/plans/"},
+   {"tipo":"contem","caminho":"overlay/data/mods/onboarding/moves.ts","regex":"mentorguard","mensagem":"O golpe Mentor Guard ainda não existe em moves.ts","descricao":"Mentor Guard implementado no mod"}]},
+ {"id":"M10","titulo":"Projeto final","semana":"Semana 4","arquivo":"M10-projeto-final.md","checagens":[
+   {"tipo":"aceite","bugs":["PSO-105","PSO-107"],"descricao":"PSO-105 e PSO-107 corrigidos"},
+   {"tipo":"contem","caminho":"overlay/server/chat-plugins/onboarding.ts","regex":"cupstats","mensagem":"O comando /cupstats ainda não existe","descricao":"/cupstats implementado"},
+   {"tipo":"mentor","descricao":"Apresentação final marcada","pergunta":"Marque 30 minutos com o seu mentor para a apresentação."}]}
+]

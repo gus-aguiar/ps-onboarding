@@ -1,0 +1,8 @@
+upstream/
+node_modules/
+.env
+.env.*
+.curso/estado-local.json
+.playwright-mcp/
+.superpowers/
+*.log
